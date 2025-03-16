@@ -62,6 +62,36 @@ ecr
 ![image](https://github.com/user-attachments/assets/43431c50-c315-42a9-99cc-7e399e14050b)
 
 
+### コンパイル
+```
+oonishiteppei@MacBookPro ~/practice/hello-cdk (develop) $ npm run build                 
+
+> hello-cdk@0.1.0 build
+> tsc
+```
+
+```
+npm run build は、package.json の scripts セクションで定義された build スクリプトを実行するコマンドです。
+
+具体的な動作
+npm run build の動作は、プロジェクトごとに異なりますが、一般的には以下のような処理が行われます。
+
+1. TypeScript プロジェクトの場合
+TypeScript を JavaScript にコンパイルする:
+
+json
+コピーする
+編集する
+"scripts": {
+  "build": "tsc"
+}
+tsc (TypeScript コンパイラ) を実行し、src/ 内の .ts ファイルを dist/ に .js として出力する
+```
+
+### アプリの CDK スタックの一覧表示
+oonishiteppei@MacBookPro ~/practice/hello-cdk (develop) $ cdk list --profile onishi                         
+HelloCdkStack
+
 
 
 
